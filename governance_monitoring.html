@@ -333,15 +333,15 @@
         <header>
             <h1>🏛️ Aave V3 Governance Monitoring</h1>
             <p class="subtitle">Real-time parameter tracking and governance activity monitoring</p>
-            <div class="timestamp">Last updated: November 28, 2026 at 06:02 AM UTC</div>
+            <div class="timestamp">Last updated: November 29, 2026 at 05:20 AM UTC</div>
         </header>
 
         
     <div class="section">
         <h2>📊 Summary</h2>
         <div class="summary-grid">
-            <div class="summary-card success">
-                <div class="summary-number">0</div>
+            <div class="summary-card critical">
+                <div class="summary-number">11</div>
                 <div class="summary-label">Critical Changes</div>
             </div>
             <div class="summary-card success">
@@ -349,11 +349,11 @@
                 <div class="summary-label">High Risk Changes</div>
             </div>
             <div class="summary-card">
-                <div class="summary-number">0</div>
+                <div class="summary-number">11</div>
                 <div class="summary-label">Total Parameter Changes</div>
             </div>
-            <div class="summary-card success">
-                <div class="summary-number">0</div>
+            <div class="summary-card critical">
+                <div class="summary-number">1</div>
                 <div class="summary-label">Active Alerts</div>
             </div>
         </div>
@@ -363,6 +363,12 @@
         
     <div class="section">
         <h2>🚨 Alerts</h2>
+        
+        <div class="alert critical">
+            <div class="alert-header">🔴 Critical Parameter Change</div>
+            <div class="alert-message">CRITICAL: 11 critical parameter changes detected</div>
+            <div style="margin-top: 8px; font-size: 0.9em;">Affects 11 parameter changes</div>
+        </div>
         
         <div class="alert low">
             <div class="alert-header">🟢 High Relevance Governance Activity</div>
@@ -374,11 +380,136 @@
     
         
         
-        <div class="section">
-            <h2>📈 Parameter Changes</h2>
-            <div class="no-data">No parameter changes detected</div>
-        </div>
+    <div class="section">
+        <h2>📈 Parameter Changes</h2>
+        <table class="changes-table">
+            <thead>
+                <tr>
+                    <th>Asset</th>
+                    <th>Network</th>
+                    <th>Parameter</th>
+                    <th>Old Value</th>
+                    <th>New Value</th>
+                    <th>Change %</th>
+                    <th>Risk Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td>rETH</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">15.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>566.7%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
         
+        <tr>
+            <td>mUSD</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">20.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>400.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>rETH</td>
+            <td>Ethereum</td>
+            <td>Loan To Value</td>
+            <td class="change-value">75.0%</td>
+            <td class="change-value change-negative">↘️ 0.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>CRV</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">50.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>UNI</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">50.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>crvUSD</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">50.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>tBTC</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">50.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>LBTC</td>
+            <td>Ethereum</td>
+            <td>Loan To Value</td>
+            <td class="change-value">70.0%</td>
+            <td class="change-value change-negative">↘️ 0.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>eBTC</td>
+            <td>Ethereum</td>
+            <td>Loan To Value</td>
+            <td class="change-value">67.0%</td>
+            <td class="change-value change-negative">↘️ 0.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>BTC.b</td>
+            <td>Ethereum</td>
+            <td>Loan To Value</td>
+            <td class="change-value">73.0%</td>
+            <td class="change-value change-negative">↘️ 0.0%</td>
+            <td>100.0%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>FBTC</td>
+            <td>Ethereum</td>
+            <td>Reserve Factor</td>
+            <td class="change-value">75.0%</td>
+            <td class="change-value change-positive">↗️ 100.0%</td>
+            <td>33.3%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+    
         
         
     <div class="section">
@@ -538,7 +669,7 @@ Date: 2026-11-23</p>
                 <div class="summary-label">Validation Status</div>
             </div>
             <div class="summary-card">
-                <div class="validation-score error">70.0%</div>
+                <div class="validation-score error">50.0%</div>
                 <div class="summary-label">Consistency Score</div>
             </div>
             <div class="summary-card">
@@ -550,7 +681,7 @@ Date: 2026-11-23</p>
                 <div class="summary-label">Networks Validated</div>
             </div>
         </div>
-        <h3>❌ Validation Errors</h3><ul><li>Governance mismatch: tBTC on ethereum loan_to_value is 0.0, expected 0.73 from governance change</li><li>Governance mismatch: wstETH on linea loan_to_value is 0.75, expected 0.0 from governance change</li><li>Governance mismatch: weETH on linea loan_to_value is 0.725, expected 0.0 from governance change</li></ul>
+        <h3>❌ Validation Errors</h3><ul><li>Governance mismatch: rETH on ethereum loan_to_value is 0.0, expected 0.75 from governance change</li><li>Governance mismatch: tBTC on ethereum loan_to_value is 0.0, expected 0.73 from governance change</li><li>Governance mismatch: LBTC on ethereum loan_to_value is 0.0, expected 0.7 from governance change</li><li>Governance mismatch: eBTC on ethereum loan_to_value is 0.0, expected 0.67 from governance change</li><li>Governance mismatch: BTC.b on ethereum loan_to_value is 0.0, expected 0.73 from governance change</li></ul>
         
     </div>
     

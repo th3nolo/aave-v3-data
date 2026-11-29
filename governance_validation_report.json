@@ -1,13 +1,15 @@
 {
-  "timestamp": "2026-11-28T06:02:49.411993",
+  "timestamp": "2026-11-29T05:20:17.706869",
   "validation_passed": false,
   "validation_errors": [
+    "Governance mismatch: rETH on ethereum loan_to_value is 0.0, expected 0.75 from governance change",
     "Governance mismatch: tBTC on ethereum loan_to_value is 0.0, expected 0.73 from governance change",
-    "Governance mismatch: wstETH on linea loan_to_value is 0.75, expected 0.0 from governance change",
-    "Governance mismatch: weETH on linea loan_to_value is 0.725, expected 0.0 from governance change"
+    "Governance mismatch: LBTC on ethereum loan_to_value is 0.0, expected 0.7 from governance change",
+    "Governance mismatch: eBTC on ethereum loan_to_value is 0.0, expected 0.67 from governance change",
+    "Governance mismatch: BTC.b on ethereum loan_to_value is 0.0, expected 0.73 from governance change"
   ],
   "validation_warnings": [],
-  "governance_consistency_score": 0.7,
+  "governance_consistency_score": 0.5,
   "networks_validated": 13,
   "assets_validated": 219
 }
