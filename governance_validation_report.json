@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T19:53:12.181603",
+  "timestamp": "2026-12-03T23:28:04.733336",
   "validation_passed": false,
   "validation_errors": [
     "Governance mismatch: rETH on ethereum loan_to_value is 0.0, expected 0.75 from governance change",
