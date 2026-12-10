@@ -333,15 +333,15 @@
         <header>
             <h1>🏛️ Aave V3 Governance Monitoring</h1>
             <p class="subtitle">Real-time parameter tracking and governance activity monitoring</p>
-            <div class="timestamp">Last updated: December 09, 2026 at 09:19 AM UTC</div>
+            <div class="timestamp">Last updated: December 10, 2026 at 12:44 PM UTC</div>
         </header>
 
         
     <div class="section">
         <h2>📊 Summary</h2>
         <div class="summary-grid">
-            <div class="summary-card success">
-                <div class="summary-number">0</div>
+            <div class="summary-card critical">
+                <div class="summary-number">2</div>
                 <div class="summary-label">Critical Changes</div>
             </div>
             <div class="summary-card success">
@@ -349,11 +349,11 @@
                 <div class="summary-label">High Risk Changes</div>
             </div>
             <div class="summary-card">
-                <div class="summary-number">0</div>
+                <div class="summary-number">4</div>
                 <div class="summary-label">Total Parameter Changes</div>
             </div>
-            <div class="summary-card success">
-                <div class="summary-number">0</div>
+            <div class="summary-card critical">
+                <div class="summary-number">1</div>
                 <div class="summary-label">Active Alerts</div>
             </div>
         </div>
@@ -363,6 +363,12 @@
         
     <div class="section">
         <h2>🚨 Alerts</h2>
+        
+        <div class="alert critical">
+            <div class="alert-header">🔴 Critical Parameter Change</div>
+            <div class="alert-message">CRITICAL: 2 critical parameter changes detected</div>
+            <div style="margin-top: 8px; font-size: 0.9em;">Affects 2 parameter changes</div>
+        </div>
         
         <div class="alert low">
             <div class="alert-header">🟢 High Relevance Governance Activity</div>
@@ -374,11 +380,66 @@
     
         
         
-        <div class="section">
-            <h2>📈 Parameter Changes</h2>
-            <div class="no-data">No parameter changes detected</div>
-        </div>
+    <div class="section">
+        <h2>📈 Parameter Changes</h2>
+        <table class="changes-table">
+            <thead>
+                <tr>
+                    <th>Asset</th>
+                    <th>Network</th>
+                    <th>Parameter</th>
+                    <th>Old Value</th>
+                    <th>New Value</th>
+                    <th>Change %</th>
+                    <th>Risk Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td>BTC.b</td>
+            <td>Avalanche</td>
+            <td>Liquidation Bonus</td>
+            <td class="change-value">0.0650</td>
+            <td class="change-value change-positive">↗️ 0.0700</td>
+            <td>7.7%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
         
+        <tr>
+            <td>wstETH</td>
+            <td>Arbitrum</td>
+            <td>Liquidation Bonus</td>
+            <td class="change-value">0.0720</td>
+            <td class="change-value change-positive">↗️ 0.0770</td>
+            <td>6.9%</td>
+            <td><span class="risk-badge risk-critical">critical</span></td>
+        </tr>
+        
+        <tr>
+            <td>BTC.b</td>
+            <td>Avalanche</td>
+            <td>Liquidation Threshold</td>
+            <td class="change-value">75.0%</td>
+            <td class="change-value change-negative">↘️ 74.5%</td>
+            <td>0.7%</td>
+            <td><span class="risk-badge risk-low">low</span></td>
+        </tr>
+        
+        <tr>
+            <td>wstETH</td>
+            <td>Arbitrum</td>
+            <td>Liquidation Threshold</td>
+            <td class="change-value">79.0%</td>
+            <td class="change-value change-negative">↘️ 78.5%</td>
+            <td>0.6%</td>
+            <td><span class="risk-badge risk-low">low</span></td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+    
         
         
     <div class="section">
@@ -413,6 +474,20 @@
         
         <div class="post-card">
             <div class="post-title">
+                <a href="https://governance.aave.com/t/risk-stewards-liquidation-parameter-changes-on-aave-v3-2026-12-08/26713" target="_blank">Risk Stewards: Liquidation Parameter Changes on Aave V3 / 2026.12.08</a>
+            </div>
+            <div class="post-meta">
+                Source: Aave Governance | 
+                Relevance: <span class="relevance-score">12.0</span>
+                 | Wed, 09 Dec 2026 15:23:01 +0000
+            </div>
+            <div class="post-description">
+            <h2><a name="p-67070-summary-1" class="anchor" href="https://governance.aave.com#p-67070-summary-1" aria-label="Heading link"></a>Summary</h2>
+<p>We propose a paired Risk Steward update o...</div>
+        </div>
+        
+        <div class="post-card">
+            <div class="post-title">
                 <a href="https://governance.aave.com/t/direct-to-aip-volatile-asset-interest-rate-adjustments/26698" target="_blank">[Direct-to-AIP] Volatile Asset Interest Rate Adjustments</a>
             </div>
             <div class="post-meta">
@@ -443,28 +518,16 @@
         
         <div class="post-card">
             <div class="post-title">
-                <a href="https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-instance/26510" target="_blank">[ARFC] Sentora Externally Curated Hub & Spoke Framework on Aave V4: Tempo OUSD Instance</a>
+                <a href="https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-reductions-on-aave-v3-2026-12-09/26708" target="_blank">Risk Stewards: Supply and Borrow Cap Reductions on Aave V3 / 2026.12.09</a>
             </div>
             <div class="post-meta">
                 Source: Aave Governance | 
-                Relevance: <span class="relevance-score">8.0</span>
-                 | Wed, 25 Nov 2026 23:19:54 +0000
+                Relevance: <span class="relevance-score">10.0</span>
+                 | Wed, 09 Dec 2026 11:00:00 +0000
             </div>
             <div class="post-description">
-            <h1><a name="p-66781-arfc-sentora-externally-curated-hub-spoke-on-aave-v4-tempo-ousd-instance-1" class="anchor" href="https://governance.aave.com#p-66781-arfc-sentora-externally-curated-h...</div>
-        </div>
-        
-        <div class="post-card">
-            <div class="post-title">
-                <a href="https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-on-aave-v4-base-rlusd-instance/26509" target="_blank">[ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Base RLUSD Instance</a>
-            </div>
-            <div class="post-meta">
-                Source: Aave Governance | 
-                Relevance: <span class="relevance-score">8.0</span>
-                 | Wed, 25 Nov 2026 22:59:39 +0000
-            </div>
-            <div class="post-description">
-            <h1><a name="p-66780-arfc-sentora-externally-curated-hub-spoke-on-aave-v4-base-rlusd-instance-1" class="anchor" href="https://governance.aave.com#p-66780-arfc-sentora-externally-curated-h...</div>
+            <h2><a name="p-67063-summary-1" class="anchor" href="https://governance.aave.com#p-67063-summary-1" aria-label="Heading link"></a>Summary</h2>
+<p>LlamaRisk recommends the following parame...</div>
         </div>
         
         <div class="post-card">
@@ -497,6 +560,20 @@
         
         <div class="post-card">
             <div class="post-title">
+                <a href="https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-10/26719" target="_blank">Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.10</a>
+            </div>
+            <div class="post-meta">
+                Source: Aave Governance | 
+                Relevance: <span class="relevance-score">8.0</span>
+                 | Thu, 10 Dec 2026 12:41:03 +0000
+            </div>
+            <div class="post-description">
+            <h2><a name="p-67078-summary-1" class="anchor" href="https://governance.aave.com#p-67078-summary-1" aria-label="Heading link"></a>Summary</h2>
+<p>LlamaRisk recommends the following parame...</div>
+        </div>
+        
+        <div class="post-card">
+            <div class="post-title">
                 <a href="https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07/26692" target="_blank">Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07</a>
             </div>
             <div class="post-meta">
@@ -506,20 +583,6 @@
             </div>
             <div class="post-description">
             <h2><a name="p-67038-summary-1" class="anchor" href="https://governance.aave.com#p-67038-summary-1" aria-label="Heading link"></a>Summary</h2>
-<p>LlamaRisk recommends the following parame...</div>
-        </div>
-        
-        <div class="post-card">
-            <div class="post-title">
-                <a href="https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-04/26657" target="_blank">Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.04</a>
-            </div>
-            <div class="post-meta">
-                Source: Aave Governance | 
-                Relevance: <span class="relevance-score">8.0</span>
-                 | Fri, 04 Dec 2026 13:34:21 +0000
-            </div>
-            <div class="post-description">
-            <h2><a name="p-66990-summary-1" class="anchor" href="https://governance.aave.com#p-66990-summary-1" aria-label="Heading link"></a>Summary</h2>
 <p>LlamaRisk recommends the following parame...</div>
         </div>
         
