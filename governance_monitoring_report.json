@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T11:26:19.787166",
+  "timestamp": "2026-12-14T12:10:19.970896",
   "governance_posts_found": 42,
   "parameter_changes_detected": 0,
   "alerts_generated": 1,
@@ -99,7 +99,7 @@
   "alerts": [
     {
       "alert_type": "high_relevance_governance_activity",
-      "message": "INFO: 19 high-relevance governance posts detected",
+      "message": "INFO: 18 high-relevance governance posts detected",
       "severity": "low",
       "parameter_changes_count": 0
     }
