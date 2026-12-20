@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-19T03:41:34.941434",
+  "timestamp": "2026-12-20T03:27:44.971301",
   "governance_posts_found": 42,
-  "parameter_changes_detected": 0,
-  "alerts_generated": 1,
+  "parameter_changes_detected": 5,
+  "alerts_generated": 2,
   "governance_posts": [
     {
       "title": "[Direct-to-AIP] Disable Borrowing of LINK, WAVAX, WBNB and GNO",
@@ -95,8 +95,60 @@
       "relevance_score": 8.0
     }
   ],
-  "parameter_changes": [],
+  "parameter_changes": [
+    {
+      "asset": "m.DAI",
+      "network": "metis",
+      "parameter": "liquidation_bonus",
+      "old_value": 0.050000000000000044,
+      "new_value": 1.05,
+      "change_percentage": 19.999999999999982,
+      "risk_level": "critical"
+    },
+    {
+      "asset": "Metis",
+      "network": "metis",
+      "parameter": "liquidation_bonus",
+      "old_value": 0.10000000000000009,
+      "new_value": 1.1,
+      "change_percentage": 9.999999999999991,
+      "risk_level": "critical"
+    },
+    {
+      "asset": "m.USDC",
+      "network": "metis",
+      "parameter": "liquidation_bonus",
+      "old_value": 0.050000000000000044,
+      "new_value": 1.05,
+      "change_percentage": 19.999999999999982,
+      "risk_level": "critical"
+    },
+    {
+      "asset": "m.USDT",
+      "network": "metis",
+      "parameter": "liquidation_bonus",
+      "old_value": 0.050000000000000044,
+      "new_value": 1.05,
+      "change_percentage": 19.999999999999982,
+      "risk_level": "critical"
+    },
+    {
+      "asset": "WETH",
+      "network": "metis",
+      "parameter": "liquidation_bonus",
+      "old_value": 0.07499999999999996,
+      "new_value": 1.075,
+      "change_percentage": 13.333333333333341,
+      "risk_level": "critical"
+    }
+  ],
   "alerts": [
+    {
+      "alert_type": "critical_parameter_change",
+      "message": "CRITICAL: 5 critical parameter changes detected",
+      "severity": "critical",
+      "parameter_changes_count": 5
+    },
     {
       "alert_type": "high_relevance_governance_activity",
       "message": "INFO: 15 high-relevance governance posts detected",
@@ -105,11 +157,11 @@
     }
   ],
   "summary": {
-    "critical_changes": 0,
+    "critical_changes": 5,
     "high_risk_changes": 0,
     "medium_risk_changes": 0,
     "low_risk_changes": 0,
-    "critical_alerts": 0,
+    "critical_alerts": 1,
     "high_severity_alerts": 0
   }
 }
