@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T03:27:44.971301",
+  "timestamp": "2026-12-21T03:46:27.471993",
   "governance_posts_found": 42,
   "parameter_changes_detected": 5,
   "alerts_generated": 2,
@@ -100,45 +100,45 @@
       "asset": "m.DAI",
       "network": "metis",
       "parameter": "liquidation_bonus",
-      "old_value": 0.050000000000000044,
-      "new_value": 1.05,
-      "change_percentage": 19.999999999999982,
+      "old_value": 1.05,
+      "new_value": 0.050000000000000044,
+      "change_percentage": 0.9523809523809523,
       "risk_level": "critical"
     },
     {
       "asset": "Metis",
       "network": "metis",
       "parameter": "liquidation_bonus",
-      "old_value": 0.10000000000000009,
-      "new_value": 1.1,
-      "change_percentage": 9.999999999999991,
+      "old_value": 1.1,
+      "new_value": 0.10000000000000009,
+      "change_percentage": 0.9090909090909091,
       "risk_level": "critical"
     },
     {
       "asset": "m.USDC",
       "network": "metis",
       "parameter": "liquidation_bonus",
-      "old_value": 0.050000000000000044,
-      "new_value": 1.05,
-      "change_percentage": 19.999999999999982,
+      "old_value": 1.05,
+      "new_value": 0.050000000000000044,
+      "change_percentage": 0.9523809523809523,
       "risk_level": "critical"
     },
     {
       "asset": "m.USDT",
       "network": "metis",
       "parameter": "liquidation_bonus",
-      "old_value": 0.050000000000000044,
-      "new_value": 1.05,
-      "change_percentage": 19.999999999999982,
+      "old_value": 1.05,
+      "new_value": 0.050000000000000044,
+      "change_percentage": 0.9523809523809523,
       "risk_level": "critical"
     },
     {
       "asset": "WETH",
       "network": "metis",
       "parameter": "liquidation_bonus",
-      "old_value": 0.07499999999999996,
-      "new_value": 1.075,
-      "change_percentage": 13.333333333333341,
+      "old_value": 1.075,
+      "new_value": 0.07499999999999996,
+      "change_percentage": 0.9302325581395349,
       "risk_level": "critical"
     }
   ],
