@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-23T04:37:31.411346",
-  "governance_posts_found": 43,
-  "parameter_changes_detected": 0,
-  "alerts_generated": 1,
+  "timestamp": "2026-12-24T04:42:40.286868",
+  "governance_posts_found": 44,
+  "parameter_changes_detected": 10,
+  "alerts_generated": 2,
   "governance_posts": [
     {
       "title": "[ARFC] Onboard XUSD (StraitsX) to Aave V3 Monad",
@@ -95,8 +95,105 @@
       "relevance_score": 8.0
     }
   ],
-  "parameter_changes": [],
+  "parameter_changes": [
+    {
+      "asset": "m.DAI",
+      "network": "metis",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "Metis",
+      "network": "metis",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "m.USDC",
+      "network": "metis",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "m.USDT",
+      "network": "metis",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "WETH",
+      "network": "metis",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "WETH",
+      "network": "scroll",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "USDC",
+      "network": "scroll",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "wstETH",
+      "network": "scroll",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "weETH",
+      "network": "scroll",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    },
+    {
+      "asset": "SCR",
+      "network": "scroll",
+      "parameter": "reserve_factor",
+      "old_value": 0.99,
+      "new_value": 1.0,
+      "change_percentage": 0.01010101010101011,
+      "risk_level": "high"
+    }
+  ],
   "alerts": [
+    {
+      "alert_type": "high_risk_parameter_change",
+      "message": "HIGH RISK: 10 high-risk parameter changes detected",
+      "severity": "high",
+      "parameter_changes_count": 10
+    },
     {
       "alert_type": "high_relevance_governance_activity",
       "message": "INFO: 15 high-relevance governance posts detected",
@@ -106,10 +203,10 @@
   ],
   "summary": {
     "critical_changes": 0,
-    "high_risk_changes": 0,
+    "high_risk_changes": 10,
     "medium_risk_changes": 0,
     "low_risk_changes": 0,
     "critical_alerts": 0,
-    "high_severity_alerts": 0
+    "high_severity_alerts": 1
   }
 }
