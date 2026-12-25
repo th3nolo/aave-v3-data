@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T04:42:40.288635",
+  "timestamp": "2026-12-25T04:25:50.647057",
   "validation_passed": false,
   "validation_errors": [
     "Governance mismatch: m.DAI on metis liquidation_bonus is 0.050000000000000044, expected 1.05 from governance change",
